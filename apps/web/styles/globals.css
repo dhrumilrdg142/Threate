@@ -1,0 +1,48 @@
+@import "./theme.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    background-image:
+      radial-gradient(circle at top, rgb(var(--color-primary) / 0.14), transparent 32%),
+      linear-gradient(180deg, rgb(var(--color-background)) 0%, rgb(var(--color-background)) 100%);
+  }
+
+  ::selection {
+    background-color: rgb(var(--color-primary) / 0.22);
+  }
+}
+
+@layer utilities {
+  .surface-card {
+    background-color: rgb(var(--color-card) / 0.82);
+    backdrop-filter: blur(20px);
+    box-shadow: var(--shadow-soft);
+  }
+
+  .surface-panel {
+    background-color: rgb(var(--color-card-elevated) / 0.9);
+    backdrop-filter: blur(24px);
+    box-shadow: var(--shadow-float);
+  }
+
+  .text-muted {
+    color: rgb(var(--color-text-muted));
+  }
+
+  .ring-brand {
+    box-shadow: 0 0 0 1px rgb(var(--color-ring) / 0.18), 0 0 0 8px rgb(var(--color-ring) / 0.08);
+  }
+}

@@ -1,0 +1,34 @@
+:root {
+  --font-sans: "Space Grotesk";
+  --color-primary: 16 163 127;
+  --color-secondary: 15 23 42;
+  --color-accent: 34 197 94;
+  --color-background: 255 255 255;
+  --color-text: 15 23 42;
+  --color-text-muted: 107 114 128;
+  --color-card: 248 250 252;
+  --color-card-elevated: 255 255 255;
+  --color-border: 226 232 240;
+  --color-muted: 241 245 249;
+  --color-ring: 16 163 127;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --shadow-soft: 0 20px 45px rgba(15, 23, 42, 0.08);
+  --shadow-float: 0 24px 60px rgba(15, 23, 42, 0.12);
+}
+
+.dark {
+  --color-primary: 16 163 127;
+  --color-secondary: 15 23 42;
+  --color-accent: 34 197 94;
+  --color-background: 11 15 25;
+  --color-text: 229 231 235;
+  --color-text-muted: 156 163 175;
+  --color-card: 17 24 39;
+  --color-card-elevated: 15 23 42;
+  --color-border: 31 41 55;
+  --color-muted: 17 24 39;
+  --color-ring: 16 163 127;
+  --shadow-soft: 0 20px 45px rgba(2, 6, 23, 0.38);
+  --shadow-float: 0 24px 60px rgba(2, 6, 23, 0.42);
+}

@@ -1,0 +1,21 @@
+node_modules
+.next
+dist
+.env
+.env.local
+.env.*.local
+coverage
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.turbo
+.DS_Store
+Thumbs.db
+.env
+.env.local
+.env.* .local
+.idea
+.vscode
+.env
+.env.*
